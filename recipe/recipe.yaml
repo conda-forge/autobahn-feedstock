@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "26.11.2"
+  version: "26.12.1"
 
 package:
   name: autobahn
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/autobahn/autobahn-${{ version }}.tar.gz
-  sha256: 01565594de3e1d1aaec7145ef7d6d67ec1c1f51412f6aa426e33f8b787b17bef
+  sha256: 50456a64c107b92684f1238bd1be73b0a64ba06127f67efdebcf6ac8a892b928
 
 build:
   number: 0
