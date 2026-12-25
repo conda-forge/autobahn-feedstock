@@ -15,7 +15,7 @@ build:
   number: 0
   script: python -m pip install . -vv --no-build-isolation --no-deps
   skip:
-    - match(python, "<3.11")
+    - match(python, "<3.12")
   python:
     entry_points:
       - wamp = autobahn.__main__:_main
