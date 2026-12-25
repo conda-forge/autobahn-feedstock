@@ -230,5 +230,6 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@pb01ka](https://github.com/pb01ka/)
 * [@synapticarbors](https://github.com/synapticarbors/)
 
