@@ -15,7 +15,7 @@ build:
   number: 0
   script: python -m pip install . -vv --no-build-isolation --no-deps
   skip:
-    - match(python, "<3.11")
+    - match(python, "<3.12")
   python:
     entry_points:
       - wamp = autobahn.__main__:_main
@@ -28,7 +28,7 @@ requirements:
         - cross-python_${{ target_platform }}
         - hatchling
         - cffi >=2.0.0
-        - setuptools
+        - setuptools >=70.0.0
     - ${{ compiler('c') }}
     - ${{ stdlib("c") }}
   host:
@@ -40,7 +40,7 @@ requirements:
   run:
     - python
     - txaio >=25.12.2
-    - cryptography >=50
+    - cryptography >=51.0.1
     - hyperlink >=21.0.0
     - msgpack-python >=1.0.2
     - ujson >=4.0.2
